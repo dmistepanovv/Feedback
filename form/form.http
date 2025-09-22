@@ -1,0 +1,6 @@
+@form_HostAddress = http://localhost:5157
+
+GET {{form_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

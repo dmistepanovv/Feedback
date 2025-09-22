@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "form.Controllers.FormController",
+    "Method": "SubmitFeedback",
+    "RelativePath": "api/Form",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "form.DTOs.FormRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
